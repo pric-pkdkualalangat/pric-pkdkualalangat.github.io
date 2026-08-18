@@ -1,0 +1,12 @@
+STREAMING_CHUNK:Defining workflow name and triggers...name: Deploy PRIC PKD Kuala Langat to GitHub Pageson:push:branches: ["main"] # Adjust if your main branch is named 'master'workflow_dispatch:STREAMING_CHUNK:Configuring essential deployment permissions...permissions:contents: readpages: writeid-token: writeSTREAMING_CHUNK:Setting up concurrency group to prevent deployment cancellation...Crucial: Prevent multiple simultaneous deployments from cancelling each otherconcurrency:group: "pages"cancel-in-progress: falsejobs:STREAMING_CHUNK:Defining build and deployment job...deploy:environment:name: github-pagesurl: ${{ steps.deployment.outputs.page_url }}runs-on: ubuntu-lateststeps:- name: Checkout repositoryuses: actions/checkout@v4  - name: Setup Pages
+    uses: actions/configure-pages@v5
+
+  - name: Upload website artifact
+    uses: actions/upload-pages-artifact@v3
+    with:
+      # Upload entire repository root (containing index.html)
+      path: '.'
+
+  - name: Deploy to GitHub Pages
+    id: deployment
+    uses: actions/deploy-pages@v5
