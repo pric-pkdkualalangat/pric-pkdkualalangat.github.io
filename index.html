@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIC PKD Kuala Langat - Pusat Sumber & Informasi Farmasi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        kkm: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#075985',
+                            800: '#0c4a6e',
+                            900: '#0f172a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .bg-pattern {
+            background-color: #0f172a;
+            background-image: radial-gradient(#1e293b 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between">
+
+    <div>
+        <!-- Government Notice Bar -->
+        <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+            <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+                <div class="flex items-center space-x-2">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span class="font-medium text-slate-200">Pejabat Kesihatan Daerah Kuala Langat</span>
+                </div>
+                <div class="flex items-center space-x-4 text-slate-400">
+                    <span><i class="fa-solid fa-phone text-xs mr-1"></i> 03-3187 2355</span>
+                    <span><i class="fa-solid fa-clock text-xs mr-1"></i> 8:00 AM - 5:00 PM</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Minimal Header -->
+        <header class="bg-white border-b border-slate-200">
+            <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-kkm-600 text-white flex items-center justify-center font-bold text-lg shadow-md shadow-kkm-500/20">
+                        <i class="fa-solid fa-prescription-bottle-medical"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-extrabold text-slate-900 text-lg leading-tight tracking-tight">PRIC PKD KUALA LANGAT</h1>
+                        <p class="text-xs text-slate-500">Pharmacy Resource & Information Centre</p>
+                    </div>
+                </div>
+                <span class="px-3 py-1 bg-amber-50 text-amber-700 border border-amber-200 rounded-full text-xs font-semibold flex items-center gap-1.5">
+                    <i class="fa-solid fa-code-branch text-amber-500"></i> GitHub Pages Demo
+                </span>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <main class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+            <div class="bg-pattern text-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-800 relative overflow-hidden">
+                <div class="relative z-10 max-w-2xl">
+                    <div class="inline-flex items-center space-x-2 bg-kkm-500/20 border border-kkm-400/30 text-kkm-300 px-3 py-1 rounded-full text-xs font-semibold mb-6">
+                        <i class="fa-solid fa-[#00aa6c] fa-circle-check text-emerald-400"></i>
+                        <span>Laman Rasmi Dalam Pembinaan</span>
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4">
+                        Pusat Sumber & Informasi Farmasi <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-kkm-400 to-emerald-400">PKD Kuala Langat</span>
+                    </h2>
+
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-8">
+                        Selamat datang ke portal maklumat ubat-ubatan dan Perkhidmatan Tambah Nilai Farmasi (VAS) bagi seluruh Klinik Kesihatan di Daerah Kuala Langat, Selangor.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3">
+                        <a href="tel:0331872355" class="px-5 py-2.5 bg-kkm-600 hover:bg-kkm-500 text-white font-semibold text-xs sm:text-sm rounded-xl transition flex items-center gap-2 shadow-lg shadow-kkm-600/30">
+                            <i class="fa-solid fa-phone"></i> Hubungi Farmasi Utama
+                        </a>
+                        <a href="#perkhidmatan" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-semibold text-xs sm:text-sm rounded-xl transition flex items-center gap-2">
+                            <i class="fa-solid fa-circle-info"></i> Maklumat Perkhidmatan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Info Cards Grid -->
+            <div id="perkhidmatan" class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+                <!-- Card 1: UMP -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                    <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Ubat Melalui Pos (UMP)</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Penghantaran bekalan ubat susulan secara terus ke rumah anda menerusi Pos Laju.
+                    </p>
+                </div>
+
+                <!-- Card 2: Drive-Thru -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Farmasi Pandu Lalu</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Ambil ubat susulan secara cepat dan mudah di kaunter pandu lalu KK Telok Datok & KK TPG.
+                    </p>
+                </div>
+
+                <!-- Card 3: SPUB -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                    <div class="w-10 h-10 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-hospital-user"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">Sistem SPUB</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Ambil ubat ulangan di mana-mana Klinik Kesihatan berhampiran pilihan anda.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Status Alert Box -->
+            <div class="mt-10 bg-blue-50 border border-blue-200 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-blue-900">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 flex-shrink-0">
+                        <i class="fa-solid fa-bullhorn text-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm">Pengumuman Pelancaran</h4>
+                        <p class="text-xs text-blue-700 mt-0.5">Portal rasmi penuh sedang dimuat naik ke repositori GitHub. Sila datang semula tidak lama lagi.</p>
+                    </div>
+                </div>
+                <div class="text-xs font-semibold px-3 py-1.5 bg-blue-600 text-white rounded-lg whitespace-nowrap">
+                    Versi 1.0 (Placeholder)
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="text-center sm:text-left">
+                <p class="font-semibold text-slate-300">Pejabat Kesihatan Daerah Kuala Langat</p>
+                <p class="text-slate-500 mt-0.5">Jabatan Kesihatan Negeri Selangor | Kementerian Kesihatan Malaysia</p>
+            </div>
+            <div class="text-center sm:text-right text-slate-500">
+                <p>&copy; 2026 PRIC PKD Kuala Langat.</p>
+                <p class="mt-0.5">Hosted via GitHub Pages</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
